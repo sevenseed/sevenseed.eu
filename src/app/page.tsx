@@ -21,7 +21,7 @@ export const metadata = pageMetadata({
 const orgInput: OrganizationInput = {
 	name: "Seven Seed",
 	url: SITE_URL,
-	logo: `${SITE_URL}/images/sevenseed-og.png`,
+	logo: `${SITE_URL}/icons/icon-512.png`,
 	description: SITE_DESCRIPTION,
 	sameAs: [
 		"https://www.linkedin.com/company/seven-seed",
