@@ -16,7 +16,7 @@ export default function HeroSection() {
 			<SeedMark className="absolute top-4 -right-24 -z-10 h-[30rem] text-seed-500/20 sm:right-0 lg:right-12" />
 
 			<div className="mx-auto max-w-6xl px-6 pt-14 pb-40 lg:px-8 lg:pt-20">
-				<Eyebrow tone="dark">Brussels think tank, since 2023</Eyebrow>
+				<Eyebrow tone="dark">Building since 2023</Eyebrow>
 				<h1 className="mt-5 max-w-4xl font-display text-5xl leading-[1.02] font-extrabold tracking-tight text-white sm:text-6xl lg:text-7xl">
 					For a more <span className="text-seed-300">autonomous</span> Europe.
 				</h1>
