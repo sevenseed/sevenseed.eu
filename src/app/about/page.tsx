@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata({
 	title: "About - Seven Seed",
 	description:
-		"Seven Seed is a Brussels think tank working for a more autonomous Europe, with a focus on artificial intelligence, defence and the startups building them.",
+		"Seven Seed works from Brussels for a more autonomous Europe, with a focus on artificial intelligence, defence and the startups building them.",
 	path: "/about",
 });
 
@@ -31,7 +31,7 @@ const pillars = [
 
 const AboutPage = () => (
 	<>
-		<PageHero eyebrow="About" title="A think tank that builds.">
+		<PageHero eyebrow="About" title="Thinking that builds.">
 			<p>
 				Seven Seed is based in Brussels and works for a more autonomous Europe:
 				one that can develop, own and control the technologies its prosperity
