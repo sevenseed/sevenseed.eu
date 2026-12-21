@@ -3,7 +3,23 @@
 
 @theme {
 	--font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-	--font-display: var(--font-roboto), ui-sans-serif, system-ui, sans-serif;
+	--font-display:
+		"Cabinet Grotesk", var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+	--font-mono: var(--font-plex-mono), ui-monospace, monospace;
+
+	--color-navy-950: #060d29;
+	--color-navy-900: #0a1741;
+	--color-navy-800: #10225e;
+	--color-navy-700: #1a3180;
+
+	--color-seed-50: #f3f6fc;
+	--color-seed-100: #e3eaf8;
+	--color-seed-200: #b9cbf0;
+	--color-seed-300: #8eaae6;
+	--color-seed-400: #5a82d4;
+	--color-seed-500: #305cb7;
+	--color-seed-600: #264b98;
+	--color-seed-700: #1f3d7c;
 }
 
 [hidden] {

@@ -22,7 +22,7 @@ const initialFormState: FormState = {
 };
 
 const inputClassName =
-	"rounded-xl border border-slate-200 px-4 py-3 text-base text-slate-900 shadow-sm transition-colors focus:border-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-200 disabled:bg-slate-100";
+	"rounded-sm border border-slate-300 px-4 py-3 text-base text-slate-900 shadow-sm transition-colors focus:border-seed-500 focus:outline-none focus:ring-2 focus:ring-seed-100 disabled:bg-slate-100";
 
 export default function ContactForm() {
 	const [form, setForm] = useState<FormState>(initialFormState);
@@ -51,8 +51,8 @@ export default function ContactForm() {
 
 	if (status === "success") {
 		return (
-			<div className="rounded-2xl bg-linear-to-br from-blue-50 to-indigo-50 p-8 text-center">
-				<h4 className="text-xl font-semibold text-slate-900">
+			<div className="rounded-sm border border-seed-100 bg-seed-50 p-8 text-center">
+				<h4 className="font-display text-2xl font-bold text-navy-900">
 					Message received!
 				</h4>
 				<p className="mt-3 text-base text-slate-600">
@@ -139,7 +139,7 @@ export default function ContactForm() {
 
 			<button
 				type="submit"
-				className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-blue-600 to-indigo-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition-transform hover:scale-[1.02] focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 disabled:cursor-not-allowed disabled:opacity-80"
+				className="inline-flex items-center justify-center gap-2 rounded-sm bg-seed-500 px-6 py-3 font-mono text-xs font-medium uppercase tracking-[0.15em] text-white transition-colors hover:bg-seed-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-seed-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-80"
 				disabled={status === "submitting"}
 			>
 				{status === "submitting" ? "Sending…" : "Send message"}

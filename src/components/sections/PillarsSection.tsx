@@ -1,10 +1,12 @@
 import Image from "next/image";
 
+import Eyebrow from "@/components/Eyebrow";
+
 const pillars = [
 	{
 		name: "Seven Capital",
 		description:
-			"A dual-use investment fund backing startups at the intersection of commercial technology and defence applications.",
+			"Dual-use venture fund backing European startups across commercial and defence markets.",
 		href: "https://sevencapital.vc",
 		logo: "/images/logo/sevencapital.svg",
 		svg: true,
@@ -12,7 +14,7 @@ const pillars = [
 	{
 		name: "Seven Camp",
 		description:
-			"A startup accelerator program helping early-stage companies scale through mentorship, resources, and network access.",
+			"Accelerator for early-stage founders building the companies Europe will depend on.",
 		href: "https://seven.camp",
 		logo: "/images/logo/sevencamp.svg",
 		svg: true,
@@ -20,7 +22,7 @@ const pillars = [
 	{
 		name: "Seven Events",
 		description:
-			"A corporate events producer bringing together founders, investors, and policymakers at high-impact gatherings.",
+			"Brussels events producer behind gatherings for founders, investors and policymakers.",
 		href: "https://sevenevents.brussels",
 		logo: "/images/logo/sevenevents.png",
 		svg: false,
@@ -33,38 +35,44 @@ const projects = [
 		href: "https://beldoc.be",
 		logo: "/images/logo/beldoc.svg",
 		svg: true,
+		showName: false,
 	},
 	{
 		name: "AI in Defence Summit",
 		href: "https://aidefencesummit.eu",
 		logo: "/images/logo/aidefencesummit.svg",
 		svg: true,
+		// The mark is an icon without a wordmark, so the name is spelled out.
+		showName: true,
 	},
 ];
 
 export default function PillarsSection() {
 	return (
-		<section className="py-24 px-6 lg:px-8">
-			<div className="mx-auto max-w-5xl">
-				<div className="text-center mb-16">
-					<h2 className="font-display text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-						Our Pillars
-					</h2>
-					<p className="mt-4 text-lg text-gray-600 max-w-2xl mx-auto">
-						Three complementary initiatives working together to build a
-						stronger European startup ecosystem.
+		<section className="bg-white px-6 py-24 lg:px-8 lg:py-32">
+			<div className="mx-auto max-w-6xl">
+				<div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+					<div>
+						<Eyebrow>The group</Eyebrow>
+						<h2 className="mt-6 font-display text-4xl font-extrabold tracking-tight text-navy-900 sm:text-5xl">
+							The Seven Seed family.
+						</h2>
+					</div>
+					<p className="max-w-md leading-7 text-slate-600">
+						Three companies and a growing set of projects, run from Brussels
+						with one goal in common.
 					</p>
 				</div>
-				<div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+				<div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-sm border border-seed-100 bg-seed-100 md:grid-cols-3">
 					{pillars.map((pillar) => (
 						<a
 							key={pillar.name}
 							href={pillar.href}
 							target="_blank"
 							rel="noopener noreferrer"
-							className="group flex flex-col rounded-2xl border border-gray-200 bg-white p-8 shadow-sm transition-all duration-200 hover:border-blue-300 hover:shadow-md"
+							className="group flex flex-col bg-white p-8 transition-colors duration-200 hover:bg-seed-50"
 						>
-							<div className="flex items-center gap-4 mb-4 h-10">
+							<div className="flex h-10 items-center">
 								<Image
 									src={pillar.logo}
 									alt={pillar.name}
@@ -74,41 +82,45 @@ export default function PillarsSection() {
 									unoptimized={pillar.svg}
 								/>
 							</div>
-							<p className="text-gray-600 text-sm leading-6 flex-1">
+							<p className="mt-6 flex-1 text-sm leading-6 text-slate-600">
 								{pillar.description}
 							</p>
-							<span className="mt-4 text-sm font-medium text-blue-600 group-hover:text-blue-700">
-								Visit website &rarr;
+							<span className="mt-6 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-seed-500 group-hover:text-seed-700">
+								{new URL(pillar.href).hostname} &rarr;
 							</span>
 						</a>
 					))}
 				</div>
 
-				{/* Projects */}
-				<div className="mt-24">
-					<div className="flex items-center justify-center gap-x-6">
-						<span className="text-xs font-medium uppercase tracking-wider text-gray-400">
-							Projects
-						</span>
-						{projects.map((item) => (
-							<a
-								key={item.name}
-								href={item.href}
-								target="_blank"
-								rel="noopener noreferrer"
-								className="opacity-50 hover:opacity-100 transition-opacity duration-200"
-							>
-								<Image
-									src={item.logo}
-									alt={item.name}
-									width={100}
-									height={28}
-									className="h-6 w-auto"
-									unoptimized={item.svg}
-								/>
-							</a>
-						))}
-					</div>
+				<div className="mt-12 flex flex-wrap items-center gap-x-10 gap-y-6">
+					<span className="font-mono text-[0.7rem] uppercase tracking-[0.2em] text-slate-400">
+						Projects
+					</span>
+					{projects.map((item) => (
+						<a
+							key={item.name}
+							href={item.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							className="flex items-center gap-2 opacity-70 transition-opacity duration-200 hover:opacity-100"
+						>
+							<Image
+								src={item.logo}
+								alt={item.showName ? "" : item.name}
+								width={100}
+								height={28}
+								className={
+									item.showName ? "-my-2 h-11 w-auto" : "h-7 w-auto"
+								}
+								unoptimized={item.svg}
+							/>
+							{item.showName && (
+								<span className="font-display text-sm font-bold text-navy-900">
+									{item.name}
+								</span>
+							)}
+						</a>
+					))}
 				</div>
 			</div>
 		</section>

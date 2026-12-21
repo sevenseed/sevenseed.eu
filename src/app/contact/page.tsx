@@ -1,20 +1,30 @@
 import ContactForm from "@/components/ContactForm";
+import PageHero from "@/components/PageHero";
+import { pageMetadata } from "@/lib/metadata";
+
+export const metadata = pageMetadata({
+	title: "Contact - Seven Seed",
+	description:
+		"Get in touch with Seven Seed about our work, the group's initiatives or a collaboration.",
+	path: "/contact",
+});
 
 const ContactPage = () => {
 	return (
-		<div className="flex flex-col max-w-2xl mx-auto gap-y-4 px-4 mb-8">
-			<div className="space-y-2">
-				<h2 className="font-display text-5xl font-extrabold tracking-tight text-gray-900 sm:text-center">
-					Get in touch
-				</h2>
-				<p className="leading-7 text-gray-600 text-lg text-balance sm:text-center">
-					Have questions about Seven Seed, our initiatives, or potential
-					collaborations? Reach out and we&apos;ll respond within 1 business
+		<>
+			<PageHero eyebrow="Contact" title="Get in touch">
+				<p>
+					Questions about Seven Seed, our initiatives or a possible
+					collaboration? Write to us and we&apos;ll reply within one business
 					day.
 				</p>
+			</PageHero>
+			<div className="mx-auto w-full max-w-6xl px-6 py-20 lg:px-8">
+				<div className="max-w-2xl">
+					<ContactForm />
+				</div>
 			</div>
-			<ContactForm />
-		</div>
+		</>
 	);
 };
 

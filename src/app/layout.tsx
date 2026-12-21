@@ -1,9 +1,10 @@
 import clsx from "clsx";
-import { Inter, Roboto } from "next/font/google";
+import { IBM_Plex_Mono, Inter } from "next/font/google";
 import { PropsWithChildren } from "react";
 
 import Footer from "@/components/layout/Footer";
 import Header from "@/components/layout/Header";
+import { SITE_DESCRIPTION, SITE_TITLE } from "@/lib/copy";
 import { pageMetadata } from "@/lib/metadata";
 import "@/styles/tailwind.css";
 
@@ -13,19 +14,16 @@ const inter = Inter({
 	variable: "--font-inter",
 });
 
-const roboto = Roboto({
+const plexMono = IBM_Plex_Mono({
 	subsets: ["latin"],
 	display: "swap",
-	variable: "--font-roboto",
-	weight: ["400", "500", "700", "900"],
+	variable: "--font-plex-mono",
+	weight: ["400", "500"],
 });
 
-const DESCRIPTION =
-	"Seven Seed is a Brussels-based think tank for European startups, focused on Artificial Intelligence and Defence.";
-
 export const metadata = pageMetadata.root({
-	title: "Seven Seed - Think Tank for European Startups",
-	description: DESCRIPTION,
+	title: SITE_TITLE,
+	description: SITE_DESCRIPTION,
 });
 
 const RootLayout = ({ children }: PropsWithChildren) => {
@@ -33,14 +31,21 @@ const RootLayout = ({ children }: PropsWithChildren) => {
 		<html
 			lang="en"
 			className={clsx(
-				"h-full scroll-smooth bg-white antialiased",
+				"h-full scroll-smooth bg-navy-950 antialiased",
 				inter.variable,
-				roboto.variable,
+				plexMono.variable,
 			)}
 		>
-			<body className="flex min-h-full flex-col font-sans">
+			<head>
+				<link rel="preconnect" href="https://api.fontshare.com" />
+				<link
+					rel="stylesheet"
+					href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@500,700,800&display=swap"
+				/>
+			</head>
+			<body className="flex min-h-full flex-col bg-white font-sans text-slate-700">
 				<Header />
-				{children}
+				<main className="flex flex-auto flex-col">{children}</main>
 				<Footer />
 			</body>
 		</html>
