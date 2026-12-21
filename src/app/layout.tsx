@@ -1,5 +1,5 @@
 import clsx from "clsx";
-import { IBM_Plex_Mono, Inter } from "next/font/google";
+import { Inter } from "next/font/google";
 import { PropsWithChildren } from "react";
 
 import Footer from "@/components/layout/Footer";
@@ -14,13 +14,6 @@ const inter = Inter({
 	variable: "--font-inter",
 });
 
-const plexMono = IBM_Plex_Mono({
-	subsets: ["latin"],
-	display: "swap",
-	variable: "--font-plex-mono",
-	weight: ["400", "500"],
-});
-
 export const metadata = pageMetadata.root({
 	title: SITE_TITLE,
 	description: SITE_DESCRIPTION,
@@ -33,7 +26,6 @@ const RootLayout = ({ children }: PropsWithChildren) => {
 			className={clsx(
 				"h-full scroll-smooth bg-navy-950 antialiased",
 				inter.variable,
-				plexMono.variable,
 			)}
 		>
 			<head>

@@ -11,8 +11,7 @@ import LinkedInIcon from "../icons/LinkedInIcon";
 const copyrightYear = new Date().getUTCFullYear();
 
 const linkClass = "text-sm text-seed-100/70 transition-colors hover:text-white";
-const headingClass =
-	"mb-4 font-mono text-[0.7rem] font-medium uppercase tracking-[0.2em] text-seed-300";
+const headingClass = "mb-4 text-sm font-semibold text-white";
 
 export default function Footer() {
 	return (
@@ -105,7 +104,7 @@ export default function Footer() {
 					</div>
 				</div>
 
-				<div className="flex flex-col justify-between gap-2 border-t border-white/10 py-8 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-seed-100/40 sm:flex-row">
+				<div className="flex flex-col justify-between gap-2 border-t border-white/10 py-8 text-xs text-seed-100/50 sm:flex-row">
 					<p>&copy; {copyrightYear} Seven Seed SRL</p>
 					<p>Brussels · Europe</p>
 				</div>

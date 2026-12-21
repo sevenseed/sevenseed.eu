@@ -10,9 +10,7 @@ export default function NotFound() {
 				<GridPattern x="50%" y="50%" patternTransform="translate(0 60)" />
 			</div>
 			<Container className="flex flex-col items-center py-16 text-center sm:py-20 lg:py-32">
-				<p className="font-mono text-xs uppercase tracking-[0.2em] text-seed-500">
-					Error 404
-				</p>
+				<p className="text-sm font-semibold text-seed-500">Error 404</p>
 				<h1 className="mt-6 font-display text-5xl font-extrabold tracking-tight text-navy-900 sm:text-6xl">
 					Page not found
 				</h1>

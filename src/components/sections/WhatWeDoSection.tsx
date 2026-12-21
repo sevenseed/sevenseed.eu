@@ -6,7 +6,7 @@ const activities = [
 		name: "Convene",
 		body: "Events that put founders, investors, officials and armed forces in the same room.",
 		via: [
-			{ name: "Seven Events", href: "https://sevenevents.brussels" },
+			{ name: "Seven Events", href: "https://sevenevents.be" },
 			{ name: "AI in Defence Summit", href: "https://aidefencesummit.eu" },
 		],
 	},
@@ -51,7 +51,7 @@ export default function WhatWeDoSection() {
 							key={activity.name}
 							className="flex flex-col border-b border-white/10 py-8 sm:px-6 sm:odd:pl-0 lg:border-b-0 lg:border-l lg:px-6 lg:odd:pl-6 lg:first:border-l-0 lg:first:pl-0"
 						>
-							<span className="font-mono text-xs tracking-[0.2em] text-seed-300">
+							<span className="text-sm font-semibold tabular-nums text-seed-300">
 								{String(index + 1).padStart(2, "0")}
 							</span>
 							<h3 className="mt-4 font-display text-2xl font-bold text-white">
@@ -71,7 +71,7 @@ export default function WhatWeDoSection() {
 														rel: "noopener noreferrer",
 													}
 												: {})}
-											className="font-mono text-[0.7rem] uppercase tracking-[0.15em] text-seed-200 transition-colors hover:text-white"
+											className="text-sm font-medium text-seed-200 transition-colors hover:text-white"
 										>
 											{item.name} &rarr;
 										</a>

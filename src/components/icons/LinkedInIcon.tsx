@@ -1,26 +1,12 @@
 export default function LinkedInIcon() {
 	return (
 		<svg
-			xmlns="http://www.w3.org/2000/svg"
-			className="h-6 w-6 rounded"
-			viewBox="0 0 512 512"
-			aria-label="LinkedIn"
-			role="img"
+			viewBox="0 0 24 24"
+			className="h-5 w-5"
+			fill="currentColor"
+			aria-hidden="true"
 		>
-			{/* background (rounded via class) */}
-			<path d="m0 0H512V512H0" fill="currentColor" />
-
-			{/* dot over the `i` */}
-			<circle cx="142" cy="138" r="37" fill="canvas" />
-
-			{/* stem of `i` and left half of `n` */}
-			<path stroke="canvas" strokeWidth="66" d="M244 194v198M142 194v198" />
-
-			{/* right half of `n` */}
-			<path
-				fill="canvas"
-				d="M276 282c0-20 13-40 36-40 24 0 33 18 33 45v105h66V279c0-61-32-89-76-89-34 0-51 19-59 32"
-			/>
+			<path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z" />
 		</svg>
 	);
 }

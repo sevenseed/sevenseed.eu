@@ -41,7 +41,7 @@ const Header = () => {
 						<Link
 							key={item.name}
 							href={item.href}
-							className="font-mono text-xs font-medium uppercase tracking-[0.15em] text-white/70 transition-colors hover:text-white"
+							className="text-sm font-medium text-white/75 transition-colors hover:text-white"
 						>
 							{item.name}
 						</Link>
@@ -84,7 +84,7 @@ const Header = () => {
 								key={item.name}
 								href={item.href}
 								onClick={() => setMobileMenuOpen(false)}
-								className="py-4 font-mono text-sm uppercase tracking-[0.15em] text-white/80 hover:text-white"
+								className="py-4 text-base font-medium text-white/85 hover:text-white"
 							>
 								{item.name}
 							</Link>

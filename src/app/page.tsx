@@ -2,8 +2,10 @@ import { organization, type OrganizationInput, website } from "@ingram-tech/nk-s
 import { JsonLd } from "@ingram-tech/nk-seo/components";
 
 import FocusAreasSection from "@/components/sections/FocusAreasSection";
+import BranchesSection from "@/components/sections/BranchesSection";
 import HeroSection from "@/components/sections/HeroSection";
-import PillarsSection from "@/components/sections/PillarsSection";
+import NewsSection from "@/components/sections/NewsSection";
+import SummitSection from "@/components/sections/SummitSection";
 import WhatWeDoSection from "@/components/sections/WhatWeDoSection";
 import WhyItMattersSection from "@/components/sections/WhyItMattersSection";
 import { SITE_URL } from "@/constants";
@@ -41,10 +43,12 @@ export default function Home() {
 				]}
 			/>
 			<HeroSection />
+			<BranchesSection />
 			<WhyItMattersSection />
-			<FocusAreasSection />
 			<WhatWeDoSection />
-			<PillarsSection />
+			<FocusAreasSection />
+			<SummitSection />
+			<NewsSection />
 		</>
 	);
 }

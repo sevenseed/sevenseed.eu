@@ -139,7 +139,7 @@ export default function ContactForm() {
 
 			<button
 				type="submit"
-				className="inline-flex items-center justify-center gap-2 rounded-sm bg-seed-500 px-6 py-3 font-mono text-xs font-medium uppercase tracking-[0.15em] text-white transition-colors hover:bg-seed-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-seed-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-80"
+				className="inline-flex items-center justify-center gap-2 rounded-sm bg-seed-500 px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-seed-400 focus:outline-none focus-visible:ring-2 focus-visible:ring-seed-500 focus-visible:ring-offset-2 disabled:cursor-not-allowed disabled:opacity-80"
 				disabled={status === "submitting"}
 			>
 				{status === "submitting" ? "Sending…" : "Send message"}

@@ -37,7 +37,7 @@ export default function WhyItMattersSection() {
 				<ol className="grid gap-px overflow-hidden rounded-sm border border-seed-100 bg-seed-100 sm:grid-cols-2 lg:col-span-7">
 					{points.map((point, index) => (
 						<li key={point.title} className="bg-white p-8">
-							<span className="font-mono text-xs font-medium tracking-[0.2em] text-seed-500">
+							<span className="text-sm font-semibold tabular-nums text-seed-500">
 								{String(index + 1).padStart(2, "0")}
 							</span>
 							<h3 className="mt-4 font-display text-xl font-bold text-navy-900">

@@ -49,7 +49,7 @@ export default function FocusAreasSection() {
 								{area.topics.map((topic) => (
 									<li
 										key={topic}
-										className="rounded-sm bg-seed-50 px-3 py-1 font-mono text-[0.7rem] uppercase tracking-[0.15em] text-seed-600"
+										className="rounded-sm bg-seed-50 px-3 py-1 text-xs font-medium text-seed-600"
 									>
 										{topic}
 									</li>

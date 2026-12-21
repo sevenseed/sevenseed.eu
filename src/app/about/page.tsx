@@ -24,7 +24,7 @@ const pillars = [
 	},
 	{
 		name: "Seven Events",
-		href: "https://sevenevents.brussels",
+		href: "https://sevenevents.be",
 		body: "an events producer bringing founders, investors and policymakers together, including the AI in Defence Summit.",
 	},
 ];
